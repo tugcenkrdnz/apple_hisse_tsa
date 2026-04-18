@@ -35,3 +35,5 @@ streamlit run app.py
 - **Tahmin Tablosu:** Modelin gelecek 10 hafta için ürettiği fiyat beklentileri.
 - **Görsel Analiz:** Tahmin edilen fiyatların zaman içindeki değişimini gösteren çizgi grafik.
 - **Trend Analizi:** Apple hissesinin geçmişteki yükseliş ve durağanlık dönemlerinin yorumlanması.
+
+  NOT: Yatırım Tavsiyesi Değildir!
