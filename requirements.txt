@@ -1,0 +1,7 @@
+pandas
+autots
+matplotlib
+seaborn
+yfinance
+streamlit
+scikit-learn
